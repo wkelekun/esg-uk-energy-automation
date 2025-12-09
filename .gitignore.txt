@@ -1,0 +1,10 @@
+# Ignore OS junk
+.DS_Store
+Thumbs.db
+
+# Ignore temporary Excel files
+~$*.xls*
+*.tmp
+
+# Ignore big original raw data (user will download themselves)
+data/raw/*.xlsx

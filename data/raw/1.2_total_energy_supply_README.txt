@@ -1,0 +1,18 @@
+This project uses the UK Department for Energy Security and Net Zero (DESNZ)
+"ET 1.2 Total energy supply" dataset.
+
+To keep the repository small and avoid licensing issues, the original Excel data
+is NOT included here.
+
+Steps to get the data:
+
+1. Go to the official UK government statistics website.
+2. Search for: "ET 1.2 total energy supply" (DESNZ energy tables).
+3. Download the latest ET_1.2 Excel file (usually named something like
+   ET_1.2_OCT_25.xlsx or similar).
+4. From that file, identify the monthly total energy supply sheet.
+5. Import that sheet into the MySQL staging table `stg_energy_monthraw` using
+   MySQL Workbench's "Table Data Import Wizard".
+
+After import, run the SQL scripts in /sql to populate the dimensional and fact
+tables, then refresh the Excel dashboard.
